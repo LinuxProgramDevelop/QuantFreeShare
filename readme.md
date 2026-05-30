@@ -1,0 +1,2 @@
+我购买的coinglass的key不用了，免费共享给大家使用
+coinglass_api_key=6128970c03fe4b72976ceece9a445088
